@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T19:13:57.634071+00:00",
+  "generated_at": "2026-12-01T00:04:33.333936+00:00",
   "coverage_complete": true,
   "validation_status": "OK",
-  "bid_records": 78,
+  "bid_records": 77,
   "sicop_records": 982,
-  "worldbank_records": 201,
-  "pending_new_ids": 1261
+  "worldbank_records": 180,
+  "pending_new_ids": 1239
 }
